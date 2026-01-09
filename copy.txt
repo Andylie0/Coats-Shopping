@@ -1,0 +1,8 @@
+40,199,3,Red,https://www2.hm.com/en_ie/productpage.0716384002.html
+50,100,5,Blue,https://www.militarysurplus.eu/product-eng-52336-TRENCHCOAT-RAIN-COAT-ROMANIAN-ARMY-NAVY-BLUE.html
+35,300,2,PPPPPP,https://gant.com/wool-blend-trench-coat-chocolate-brown/7325707231735.html
+70,555,12,Black,https://www.zalando.ro/lauren-ralph-lauren-lined-trenci-black-l4221u0c7-q11.html
+80,200,3,White,https://www.annefontaine.com/en_eu/rumba?___store=en_eu&___from_store=en_us
+60,45,3,Orange,https://www.zalando.ie/topshop-trenchcoat-orange-zir01dia7-001.html
+60,82,3,Orange,https://www.zalando.ie/topshop-trenchcoat-orange-zir01dia7-001.html
+2,124,100,Red,https://www.hm.ro
