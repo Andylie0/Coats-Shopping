@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET_MyQtApp_FILE C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/MyQtApp.exe)
+set(__QT_DEPLOY_TARGET_MyQtApp_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_MyQtApp_RUNTIME_DLLS C:/Qt/6.9.0/mingw_64/bin/Qt6Widgets.dll;C:/Qt/6.9.0/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.9.0/mingw_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_a8_9_Andylie0_FILE C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/a8_9_Andylie0.exe)
+set(__QT_DEPLOY_TARGET_a8_9_Andylie0_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_a8_9_Andylie0_RUNTIME_DLLS )

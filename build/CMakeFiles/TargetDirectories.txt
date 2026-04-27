@@ -1,0 +1,6 @@
+C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/CMakeFiles/MyQtApp.dir
+C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/CMakeFiles/a8_9_Andylie0.dir
+C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/CMakeFiles/edit_cache.dir
+C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/CMakeFiles/MyQtApp_autogen.dir
+C:/Users/Taminea/Documents/GitHub/a8-9-Andylie0/build/CMakeFiles/a8_9_Andylie0_autogen.dir
